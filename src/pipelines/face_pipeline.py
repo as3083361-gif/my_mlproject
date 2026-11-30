@@ -34,7 +34,7 @@ def get_face_embeddings(image_np):
         face_descriptor = facerec.compute_face_descriptor(image_np, shape, 1) #128 embedding
 
         encodings.append(np.array(face_descriptor))
-        return encodings
+    return encodings
 
 @st.cache_resource
 def get_trained_model():
